@@ -1,0 +1,17 @@
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment
+.env
+*.log
+review-pilot-backend/src/main/resources/application-local.yml
